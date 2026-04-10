@@ -1,0 +1,27 @@
+{
+  "name": "cyntch-framer-clone",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "clone": "node scripts/clone-framer-site.mjs",
+    "sync": "node scripts/sync-dist-to-public.mjs",
+    "dev": "npm run clone && npm run sync && next dev",
+    "build": "npm run clone && npm run sync && next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "mime-types": "^2.1.35",
+    "next": "^15.5.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.9.2"
+  }
+}
+
