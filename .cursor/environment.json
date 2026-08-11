@@ -1,0 +1,14 @@
+{
+  "name": "Cyntch Framer clone",
+  "install": "npm ci && npx playwright install --with-deps chromium",
+  "terminals": [
+    {
+      "name": "next-dev",
+      "command": "npx next dev -p 3000",
+      "description": "Next.js dev server on http://localhost:3000, serving the committed Framer snapshot in public/. To re-snapshot the live site instead, run `npm run clone && npm run sync` (uses Playwright + network); `npm run dev` does this automatically before starting the server."
+    }
+  ],
+  "ports": [
+    { "name": "next-dev", "port": 3000 }
+  ]
+}
